@@ -1,0 +1,60 @@
+[
+    {
+        "Architecture": "arm64",
+        "Config": {
+            "Cmd": [
+                "python",
+                "-m",
+                "src.pipeline"
+            ],
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PYTHONUNBUFFERED=1",
+                "PYTHONPATH=/app"
+            ],
+            "WorkingDir": "/app"
+        },
+        "Created": "2026-12-10T19:26:06.022024133-05:00",
+        "Descriptor": {
+            "digest": "sha256:01bde06ec01fd6bd416ba30e74b870cf1cc107b187fac0e6862cb0ee7db3ff90",
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "size": 2498
+        },
+        "Id": "sha256:01bde06ec01fd6bd416ba30e74b870cf1cc107b187fac0e6862cb0ee7db3ff90",
+        "Metadata": {
+            "LastTagTime": "2026-12-12T02:14:54.076549959Z"
+        },
+        "Os": "linux",
+        "Parent": "sha256:0d3babf0633dcf65656b8b16ef5ed1cfea6e84085a5c657d2555bf6654b16c2b",
+        "RepoDigests": [
+            "penguins-etl@sha256:01bde06ec01fd6bd416ba30e74b870cf1cc107b187fac0e6862cb0ee7db3ff90",
+            "ghcr.io/bcfaenza/penguins-etl@sha256:01bde06ec01fd6bd416ba30e74b870cf1cc107b187fac0e6862cb0ee7db3ff90"
+        ],
+        "RepoTags": [
+            "penguins-etl:0.1.0",
+            "penguins-etl:latest",
+            "ghcr.io/bcfaenza/penguins-etl:0.1.0"
+        ],
+        "RootFS": {
+            "Layers": [
+                "sha256:1f75ccad0a0d377a87a5f8c58b8a254a5dcfb680fe54cc9cce526208b85968ea",
+                "sha256:3dbe47b5ccff57841348dddd889455b14e37a9bac909e3e068f462f9af8c3cda",
+                "sha256:bd2d673982c8603ad2d26b63139bee075833a0f8d4256676089d3284b541c646",
+                "sha256:0856999ec0fa377bc06ca1b1189d04498d24a4797f158446bd8ab5557ee98e1d",
+                "sha256:fa13d90c42fb3ba856e4c0148d89a1ef0cd8dec5d22df9442d4fd72dc4e3a2ad",
+                "sha256:b831be78f8bcffe5ddf73251dff1f43fedcb223e78144a7189342c4561af1d9f",
+                "sha256:a81ee60e4bf4f93dc98acb874c03e59741cc82f4fe79aed5e5c4dad7bc78d493",
+                "sha256:a40cda09163af6e8f94ccf1b9460698aea92ae3d6250e2f7cb2a4e6937fea5b1",
+                "sha256:c6b4a89e063a00291e85d9030eacd6965fedb6bdf2e92643642ccbbf7638aa9b",
+                "sha256:8efb5dd7a04a79b36eae6000adac11299c357812cff3e111c3c36ca0623754d7"
+            ],
+            "Type": "layers"
+        },
+        "Size": 88924737
+    }
+]
